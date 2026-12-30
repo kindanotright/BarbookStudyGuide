@@ -1,0 +1,6 @@
+{
+  "name": "Barbook — Cocktail Recipe Quiz & Flashcards",
+  "description": "Local-first cocktail recipe flashcards and multiple-choice quiz powered by your exact CSV dataset with smart spirit grouping and missed-drink review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
